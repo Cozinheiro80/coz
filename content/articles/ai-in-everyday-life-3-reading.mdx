@@ -1,0 +1,155 @@
+---
+title: "AI in Everyday Life, Part 3: Reading: Long Documents, Short Attention"
+description: An AI can summarize forty pages in seconds. The harder question is what the summary leaves out. How I use AI to read reports, contracts and long articles, what it misses, and how I check before I rely on it.
+date: 2026-11-30
+author: Ivan Lilla
+readingTime: 9 min read
+tags: [AI, Reading, Documents, Productivity, AI in Everyday Life]
+---
+
+![A long document passing through an AI summary, then a check against the original pages, ending as a short note whose key claims point back to the source](/articles/ai-in-everyday-life-3-reading.svg)
+
+*This is the third chapter of a ten-part series on how I use AI in everyday life. One chapter a week, one real use case each time, with what worked, what failed, and the rule I kept.*
+
+## The summary that felt like understanding
+
+A few months ago I had a forty-page report to get through before a meeting. I pasted it into an assistant, asked for a summary, and got six clean bullet points in under a minute. I walked into the meeting feeling prepared.
+
+Then someone asked about a limit mentioned in a footnote on page 31, and a condition attached to the main recommendation. Neither was in my summary. I had read six bullets and believed I had read a report.
+
+Nothing the AI wrote was false. That was the problem. A summary mostly fails by leaving things out, and you cannot notice a sentence you were never shown.
+
+Last week was about writing, where the risk was sending words that are not yours. Reading is the mirror image: you get words you never read, and you start acting as if you had.
+
+## What reading is actually for
+
+I read long documents for three different reasons, and the right use of AI changes with each.
+
+- **To decide whether to read it at all.** Is this report relevant to me? Does this article say something new? A rough map is enough, and errors are cheap.
+- **To find something specific.** The notice period in a contract, the budget line in a report, the paragraph where the author discusses a given risk. This is search inside a document.
+- **To understand it and be accountable for it.** A contract I will sign, a policy I must apply, a study I will quote. Here I am responsible for what the text says, whoever helped me read it.
+
+Most mistakes I have made came from using a tool suited to the first reason for a task that belonged to the third.
+
+## Where AI helps me read
+
+**Triage.** "In five lines: what is this document, who is it for, and what does it ask of the reader?" I get a map in seconds and can decide how much of my afternoon it deserves.
+
+**Structure.** "List the sections with one line each, and tell me where the numbers are." Long documents are often badly organized, and a table of contents nobody wrote for me saves real time.
+
+**Finding passages.** "Where does the document discuss termination? Quote the exact sentences." I ask for quotations, not paraphrase, so that I can go and look.
+
+**Translating the jargon.** Legal wording, actuarial terms, medical vocabulary, academic prose. "Explain this paragraph as if I were smart but new to the field." When I do not understand a sentence, a patient explainer is very useful.
+
+**Comparing versions.** "What changed between these two drafts? List additions, removals and modifications." People are poor at spotting changes in two similar long texts. Machines are good at it, and I still check the passages that matter.
+
+**Preparing questions.** "What should I ask the author, or the other party, after reading this?" The questions often point at what the document avoids.
+
+## What AI tends to miss
+
+After enough of these surprises, the pattern is easy to name.
+
+**The exceptions.** Summaries keep the rule and drop the "unless". A limit, a carve-out, a condition buried in a subordinate clause. These are often the sentences that matter most to the person who will live with the text.
+
+**The footnotes, annexes and tables.** Material outside the main flow is treated as less important, so it is under-represented. In many documents the real terms are in the annex.
+
+**The middle.** Models tend to treat the beginning and the end of a long text more reliably than the middle, and the effect varies between tools and versions. I do not rely on a specific figure, but I behave as if a paragraph in the middle of page 25 is at higher risk of being flattened.
+
+**The author's hedging.** "The results suggest" becomes "the results show". Uncertainty is smoothed out because confident prose reads better. For a scientific paper or an expert report, this is the distortion I watch most closely.
+
+**What is not there.** A good reader notices that a report never mentions cost, or that a contract is silent on what happens at the end. A summary only describes what is present. Absence is something I have to ask about explicitly.
+
+**Scanned and messy files.** Poor OCR, tables turned into a stream of numbers, columns merged together. The AI will still answer with the same calm tone, on top of text that is partly garbled.
+
+## The method: map, quote, verify
+
+I use a short sequence, and I adapt its depth to the stakes.
+
+**1. Ask for a map before a summary.**
+Structure first: sections, key terms, where the numbers and the conditions are. This tells me what I am dealing with and shows me where the long summary would have cut.
+
+**2. Ask for claims with locations.**
+"For each key point, give the page or section and a short exact quotation." A claim without a location cannot be checked, so I treat it as a guess.
+
+**3. Verify the quotations.**
+I open the document and look at three or four of them, chosen among the ones my decision depends on. If a quotation is paraphrased or does not exist, I stop trusting the whole answer and I read the document myself.
+
+**4. Ask for what could be missing.**
+"What does this document not say that a reader would normally expect?" and "List every exception, condition, deadline and amount." Then I read those specific passages.
+
+**5. Read the critical parts myself.**
+Whatever carries a commitment, a risk or a number I will repeat: I read it in the original, in full. The AI told me where to look. The reading is mine.
+
+**6. Write down what I understood.**
+Two or three sentences in my own words, without looking at the summary. If I cannot do it, I did not understand, I only recognized.
+
+## A worked example
+
+I want to understand a rental agreement of twelve pages before signing. The names below are invented.
+
+**What I do not do.**
+
+```text
+Summarize this lease.
+```
+
+I would get something like: a one-year lease, monthly rent, a deposit, standard obligations for both sides. It is accurate, and it is nearly useless for a decision.
+
+**What I do instead.**
+
+```text
+This is a residential lease. Do four things:
+1. List the sections with one line each.
+2. List every amount, deadline and notice period, with the clause
+   number and an exact quotation.
+3. List every clause that gives one side an option, an exception
+   or a penalty.
+4. Tell me what a tenant would normally expect to find in a lease
+   that I should look for and that seems to be absent.
+```
+
+The useful output has three parts. A table of figures with clause numbers, which I can check in minutes. A list of conditional clauses, including one about automatic renewal with a notice period I had not noticed. And a short list of absent items, among them what happens to the deposit if the building is sold.
+
+I then read the renewal clause and the deposit-related clauses in the original, in full. The AI did not interpret the contract. It sent me to the four places where my attention was worth the most.
+
+This is reading help, not legal advice. If the stakes are real, a qualified person checks the contract. The AI only gets me to the right questions faster.
+
+## Long documents and tool limits
+
+Two things explain a lot of disappointing results.
+
+**Not everything fits.** Tools limit how much text they take at once, and some quietly truncate or process a document in pieces. With a very long file, I ask for the answer section by section and say which part I care about. If the tool admits it only processed a portion, I believe it and split the document myself.
+
+**Questions beat summaries.** A summary answers a question nobody asked. A targeted one, like "what are the termination conditions for each side?", points to a precise passage I can check. The more specific the question, the easier the check.
+
+## What goes wrong
+
+**Skimming by proxy.** The summary is so smooth that I stop opening the source. Within a few weeks I was reading less and remembering less. Now, whatever I will act on, I read at least in part with my own eyes.
+
+**Confident reading of an unreadable file.** A bad scan or a chaotic table produces a plausible answer on top of damaged input. If a figure looks surprising, I look at the original page.
+
+**Invented quotations.** Rare in the tools I use when the document is provided, but not impossible, especially when the document is long or the request is vague. This is why the quotation check exists.
+
+**Asking the document to agree with me.** "Confirm that this clause protects me" gets a reassuring answer. "What are the three ways this clause could work against me?" gets a better one.
+
+**Confidential documents.** A client contract, an internal report, a file containing personal data is not mine to paste anywhere. Before I load a document into a tool, I check that both the tool and the content are allowed to meet. If not, I work on an anonymized extract, a few paragraphs I rewrote in generic terms, or no AI at all.
+
+## The rule I kept
+
+If I had to compress this chapter into one sentence:
+
+**Let AI show you where to look. Do the looking yourself where it counts.**
+
+And the checklist stays short:
+
+1. Ask for a map before asking for a summary.
+2. Demand locations and exact quotations for every key claim.
+3. Open the source and check the claims my decision depends on.
+4. Ask explicitly for exceptions, conditions and what is missing.
+5. Read the critical passages in full, in the original.
+6. Restate what I understood in my own words.
+7. Check that the document is allowed to go into the tool before I paste it.
+
+## Next week
+
+Next week is about learning. Picking up a new subject over a weekend with an AI as a tutor: how to ask for explanations, quizzes and exercises, and how to avoid the trap of feeling that you understand because the explanation was clear.
