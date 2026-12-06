@@ -1,0 +1,65 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgLearn" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#431407"/>
+      <stop offset="1" stop-color="#C2410C"/>
+    </linearGradient>
+    <linearGradient id="accentLearn" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#D9F99D"/>
+      <stop offset="1" stop-color="#A3E635"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bgLearn)"/>
+  <circle cx="1480" cy="110" r="200" fill="#FDBA74" fill-opacity="0.16"/>
+  <circle cx="110" cy="830" r="220" fill="#A3E635" fill-opacity="0.10"/>
+
+  <!-- Titles -->
+  <text x="120" y="160" fill="#FED7AA" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="40" font-weight="700" letter-spacing="4">
+    AI IN EVERYDAY LIFE · PART 4
+  </text>
+  <text x="120" y="244" fill="#FFF7ED" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="64" font-weight="700">
+    Learning in a Weekend
+  </text>
+  <text x="120" y="304" fill="#D9F99D" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="30">
+    Map. Explain. Test. Do it alone.
+  </text>
+
+  <!-- Staircase -->
+  <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial" text-anchor="middle">
+    <!-- 1 Map -->
+    <rect x="120" y="600" width="330" height="130" rx="24" fill="#2B0D04" stroke="#FDBA74" stroke-width="5"/>
+    <text x="285" y="662" fill="#FFF7ED" font-size="40" font-weight="700">Map</text>
+    <text x="285" y="702" fill="#FED7AA" font-size="25">what to learn, in order</text>
+
+    <!-- 2 Explain -->
+    <rect x="470" y="530" width="330" height="200" rx="24" fill="#2B0D04" stroke="#FDBA74" stroke-width="5"/>
+    <text x="635" y="592" fill="#FFF7ED" font-size="40" font-weight="700">Explain</text>
+    <text x="635" y="632" fill="#FED7AA" font-size="25">ideas and examples</text>
+
+    <!-- 3 Test me -->
+    <rect x="820" y="460" width="330" height="270" rx="24" fill="#2B0D04" stroke="#D9F99D" stroke-width="5"/>
+    <text x="985" y="522" fill="#FFF7ED" font-size="40" font-weight="700">Test me</text>
+    <text x="985" y="562" fill="#FED7AA" font-size="25">questions, no peeking</text>
+
+    <!-- 4 Do it alone -->
+    <rect x="1170" y="390" width="330" height="340" rx="24" fill="url(#accentLearn)"/>
+    <text x="1335" y="452" fill="#431407" font-size="40" font-weight="700">Do it alone</text>
+    <text x="1335" y="492" fill="#431407" font-size="25">no AI, no notes</text>
+  </g>
+
+  <!-- Warning marker on step 2 -->
+  <rect x="478" y="456" width="314" height="52" rx="26" fill="#FDBA74" fill-opacity="0.18" stroke="#FDBA74" stroke-width="3" stroke-dasharray="10 8"/>
+  <text x="635" y="491" text-anchor="middle" fill="#FFF7ED" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="26" font-weight="700">
+    Feels clear ≠ learned
+  </text>
+
+  <!-- Flag on the top step -->
+  <path d="M1500 390V330" stroke="#D9F99D" stroke-width="5" stroke-linecap="round"/>
+  <path d="M1500 330L1440 350L1500 370Z" fill="#A3E635" stroke="#A3E635" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Caption -->
+  <text x="120" y="810" fill="#FED7AA" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="28">
+    The AI explains. The learning happens when you try without it.
+  </text>
+</svg>
