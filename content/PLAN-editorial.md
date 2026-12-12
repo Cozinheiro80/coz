@@ -12,7 +12,7 @@ Convention de fichier : `content/articles/<slug>.mdx` + couverture `public/artic
 | 2 | 2026-11-23 (rédigé) | Writing Without Losing Your Voice | Emails et messages. Décider d'abord ce qu'on veut dire. |
 | 3 | 2026-11-30 (rédigé) | Reading: Long Documents, Short Attention | Rapports, contrats, articles longs. Ce que l'IA résume ou rate, comment vérifier. |
 | 4 | 2026-12-07 (rédigé) | Learning Something New in a Weekend | Tuteur, questions de test, exercices. Piège : l'illusion de comprendre. |
-| 5 | 2026-12-14 | Deciding: Using AI as a Sparring Partner | Pré-mortem, avocat du diable. L'IA aide à peser, elle ne tranche pas. |
+| 5 | 2026-12-14 (rédigé) | Deciding: Using AI as a Sparring Partner | Pré-mortem, avocat du diable. L'IA aide à peser, elle ne tranche pas. |
 | 6 | 2026-12-21 | Planning the Week (and the Trip) | Organisation, voyages. Contraintes à donner, horaires et prix à revérifier. |
 | 7 | 2026-12-28 | Numbers at Home: Budgets, Contracts, Taxes | Finances personnelles et paperasse, sans données sensibles. |
 | 8 | 2027-01-04 | Health Questions: Informed, Not Diagnosed | Préparer un rendez-vous médical. Limites nettes et risques. |
