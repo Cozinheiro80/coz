@@ -1,0 +1,78 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgDecide" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0C1B3A"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="accentDecide" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#FDE68A"/>
+      <stop offset="1" stop-color="#FBBF24"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bgDecide)"/>
+  <circle cx="1490" cy="100" r="200" fill="#93C5FD" fill-opacity="0.16"/>
+  <circle cx="100" cy="840" r="220" fill="#FBBF24" fill-opacity="0.10"/>
+
+  <!-- Titles -->
+  <text x="120" y="160" fill="#BFDBFE" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="40" font-weight="700" letter-spacing="4">
+    AI IN EVERYDAY LIFE · PART 5
+  </text>
+  <text x="120" y="244" fill="#EFF6FF" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="64" font-weight="700">
+    Deciding: AI as Sparring Partner
+  </text>
+  <text x="120" y="304" fill="#FDE68A" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="30">
+    It argues against you. You decide.
+  </text>
+
+  <!-- Arrows from the three sparring roles to the decision -->
+  <g stroke="#93C5FD" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M520 470H640"/>
+    <path d="M640 470L618 456M640 470L618 484"/>
+    <path d="M520 600H640"/>
+    <path d="M640 600L618 586M640 600L618 614"/>
+    <path d="M520 730H640"/>
+    <path d="M640 730L618 716M640 730L618 744"/>
+  </g>
+
+  <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial" text-anchor="middle">
+    <!-- Three sparring roles -->
+    <rect x="120" y="420" width="400" height="100" rx="24" fill="#0A1530" stroke="#93C5FD" stroke-width="5"/>
+    <text x="320" y="464" fill="#EFF6FF" font-size="34" font-weight="700">Pre-mortem</text>
+    <text x="320" y="498" fill="#BFDBFE" font-size="24">it failed: why?</text>
+
+    <rect x="120" y="550" width="400" height="100" rx="24" fill="#0A1530" stroke="#93C5FD" stroke-width="5"/>
+    <text x="320" y="594" fill="#EFF6FF" font-size="34" font-weight="700">Devil's advocate</text>
+    <text x="320" y="628" fill="#BFDBFE" font-size="24">the best case against</text>
+
+    <rect x="120" y="680" width="400" height="100" rx="24" fill="#0A1530" stroke="#93C5FD" stroke-width="5"/>
+    <text x="320" y="724" fill="#EFF6FF" font-size="34" font-weight="700">What I don't know</text>
+    <text x="320" y="758" fill="#BFDBFE" font-size="24">questions to answer first</text>
+
+    <!-- Decision card -->
+    <rect x="640" y="420" width="360" height="360" rx="32" fill="#0A1530" stroke="#BFDBFE" stroke-width="5"/>
+    <text x="820" y="520" fill="#EFF6FF" font-size="44" font-weight="700">The</text>
+    <text x="820" y="574" fill="#EFF6FF" font-size="44" font-weight="700">decision</text>
+    <text x="820" y="640" fill="#BFDBFE" font-size="26">my values</text>
+    <text x="820" y="680" fill="#BFDBFE" font-size="26">my risks</text>
+    <text x="820" y="720" fill="#BFDBFE" font-size="26">my life</text>
+
+    <!-- Person card -->
+    <rect x="1080" y="420" width="400" height="360" rx="32" fill="url(#accentDecide)"/>
+    <text x="1280" y="520" fill="#0C1B3A" font-size="44" font-weight="700">I choose</text>
+    <text x="1280" y="580" fill="#0C1B3A" font-size="28">and I own the result</text>
+    <text x="1280" y="660" fill="#0C1B3A" font-size="26">the AI helps me look,</text>
+    <text x="1280" y="700" fill="#0C1B3A" font-size="26">never signs the choice</text>
+  </g>
+
+  <!-- Link between decision and person -->
+  <g stroke="#FDE68A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1000 600H1080"/>
+    <path d="M1080 600L1058 586M1080 600L1058 614"/>
+  </g>
+
+  <!-- Caption -->
+  <text x="120" y="840" fill="#BFDBFE" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="28">
+    A mirror agrees with you. A sparring partner pushes back.
+  </text>
+</svg>

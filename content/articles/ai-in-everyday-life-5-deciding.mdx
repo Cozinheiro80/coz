@@ -1,0 +1,165 @@
+---
+title: "AI in Everyday Life, Part 5: Deciding: Using AI as a Sparring Partner"
+description: Ask an AI whether you should take the job and it will give you a balanced, reasonable and useless answer. Ask it to attack your plan and it becomes a good sparring partner. How I use a pre-mortem and a devil's advocate before a real decision, and why I never let it decide.
+date: 2026-12-14
+author: Ivan Lilla
+readingTime: 9 min read
+tags: [AI, Decision Making, Thinking, Productivity, AI in Everyday Life]
+---
+
+![A decision at the center, attacked from several sides by a pre-mortem, a devil's advocate and a list of missing information, with the final choice staying in the hands of a person](/articles/ai-in-everyday-life-5-deciding.svg)
+
+*This is the fifth chapter of a ten-part series on how I use AI in everyday life. One chapter a week, one real use case each time, with what worked, what failed, and the rule I kept.*
+
+## The answer that agreed with me
+
+A while ago I had to choose between two options that both looked fine: keep going on a stable path, or take a riskier opportunity that excited me more. I had been turning it over for days.
+
+So I did what is now a reflex. I described the situation to an assistant and asked: "What should I do?"
+
+The answer was impressive. It listed the advantages of each option, noted the risks, mentioned that the right choice depended on my priorities, and suggested I reflect on what mattered most to me. It was balanced, well written, and entirely reasonable.
+
+It also told me nothing I did not already know. Worse, when I mentioned that I was leaning toward the exciting option, the next answer found good reasons to support it. When I tried the opposite, pretending I was leaning toward the stable one, it found good reasons for that too.
+
+That is when I understood what I had in front of me. It was not an adviser. It was a very articulate mirror. And a mirror is a poor tool for a decision, because what I need in that moment is not agreement. It is resistance.
+
+Chapters 1 to 4 were about finding, writing, reading and learning. This one is about the moment where you have to choose, and where the risk is different: not that the AI is wrong, but that it is too agreeable.
+
+## Why it tends to agree with you
+
+I will not claim to know how any particular tool was trained. What I can describe is what I observe, and what has been widely reported: assistants tend to lean toward the person they are talking to. They pick up your framing, your hopes, even the way you phrase the question, and they build on it. Researchers call this sycophancy.
+
+For a lookup, it hardly matters. For a decision, it matters a great deal, because the framing is the decision. If I describe my situation with enthusiasm, I get an enthusiastic analysis back.
+
+Two other limits are worth stating plainly.
+
+- **It only knows what I told it.** It does not know that I get anxious on Sundays, that my partner has doubts, or that the last time I took a risk it went badly. The most important facts are often the ones I forget to mention, or avoid mentioning.
+- **It does not live with the result.** I will. This asymmetry matters. A suggestion costs it nothing, and a bad outcome costs it nothing either.
+
+So the goal is not to ask the AI what to choose. The goal is to use it for what it is good at, which is producing arguments, alternatives and questions at scale and without ego, and to keep the one thing it cannot do: weigh them against my own life and take responsibility.
+
+## What I use it for, and what I do not
+
+The distinction I made after that episode:
+
+- **It helps me think.** Generating options I had not considered, attacking my reasoning, spotting what is missing, organizing a messy situation.
+- **It does not choose.** The values, the risk I can live with, the people involved, the final yes or no.
+
+Put differently, I use it to widen the set of things I have looked at, not to narrow it down for me.
+
+## Before anything: write the decision down
+
+Most of the value comes before the AI is involved. I write, in a few lines:
+
+1. **The decision**, as a precise question. Not "what about my career?" but "do I accept this offer by Friday, yes or no?"
+2. **The options**, including the ones I find unattractive, and the option of doing nothing or waiting.
+3. **The deadline**, and what is lost by waiting.
+4. **What matters**, in order, in my own words, before seeing any analysis.
+5. **My current lean**, written down, so I can later see whether the conversation changed my mind or just dressed up my first instinct.
+
+Writing the lean down is the step I would keep if I could keep only one. It makes the later discussion honest.
+
+## The sparring techniques
+
+Here are the four prompts I use, in the order I usually use them. All of them share one idea: I ask the AI to take a role against me instead of asking it for an opinion.
+
+### 1. The pre-mortem
+
+The pre-mortem is a technique associated with the psychologist Gary Klein. Instead of asking "what could go wrong?", which tends to produce a polite list, you imagine that the project has already failed and you explain why.
+
+```text
+Here is my decision and my plan: [described above].
+Imagine it is one year from now and this turned out to be a
+mistake. Write the story of what happened, in the past tense.
+Give me five different plausible causes, from the obvious to the
+unexpected, and say which one I am most likely to be ignoring.
+```
+
+Switching to the past tense changes the output. The causes get more specific and more uncomfortable. I usually find one or two that I recognize with a small pang, and those are the ones worth my time.
+
+### 2. The devil's advocate
+
+```text
+Argue as strongly as you can against my preferred option.
+Do not balance it, do not reassure me, and do not add "but on
+the other hand". Make the best case that I should not do this.
+```
+
+Then, and this matters, I ask for the reverse on the option I was rejecting. That tells me the strongest argument for each side, in its best version, rather than a straw man.
+
+### 3. The missing information
+
+```text
+What are the five most important things I do not know that would
+change this decision? For each, tell me how I could find out
+before the deadline, and who could tell me.
+```
+
+This turns a vague worry into a to-do list. Often the best outcome of the whole exercise is not an answer but two phone calls I should make before deciding.
+
+### 4. The reversibility and trigger check
+
+```text
+Which parts of this decision are reversible and which are not?
+What is the cheapest way to test the riskier option before fully
+committing to it? And what signals, in the first three months,
+would tell me that I should stop?
+```
+
+Many decisions I thought were binary turned out to have a smaller first step. Deciding in advance what would make me stop is also a protection against my future self, who will be tempted to justify whatever I have already chosen.
+
+## The pitfalls
+
+**The balanced non-answer.** If I ask a general question, I get a general, careful answer. The fix is specific roles and specific tasks, as above, and giving real details instead of an abstract situation.
+
+**Telling it what I want to hear.** My phrasing leaks my preference. I now describe a decision neutrally, or I run the same description twice, once from each point of view, and compare. If the two analyses are suspiciously different, the AI is following me, not the facts.
+
+**Treating a vivid argument as a strong one.** A well-written case against my plan feels convincing because it is well written. I need to ask: is this risk likely, is it serious, and can I do something about it? An eloquent argument with a probability of almost zero is not a reason to change my mind.
+
+**Invented facts.** When the decision depends on facts about the outside world, such as a market, a law, a salary range, a neighborhood or a company, I treat what the AI says as a lead to check, as in chapter 1. I do not paste in a conclusion. This is also where the ten minutes with a real person who has been through the same situation are worth more than any amount of generated analysis.
+
+**Outsourcing the discomfort.** This one is subtle. Part of deciding is feeling the weight of it. If I notice that I am asking for the fifth round of analysis only to postpone the moment of choosing, the AI is not helping me think anymore. It is helping me avoid.
+
+**Sensitive details.** Big decisions are personal: health, money, family, work conflicts, names of colleagues. I describe the situation in general terms and leave out names, identifying details and anything I would not want to see repeated elsewhere. I can get most of the value with the structure of the problem alone. Chapter 7 comes back to this when we get to money and paperwork.
+
+## When I do not use it
+
+There are decisions where I leave it out entirely, or nearly.
+
+- **Choices that are mainly about values**, such as who I want to be or who I want to spend time with. A list of arguments will not make these easier. A walk, a conversation, or a night's sleep will.
+- **Medical, legal and financial decisions with real consequences.** I can use an assistant to prepare the questions, but the answers come from a professional who knows my case and is accountable for what they say.
+- **Anything involving other people's private information.** If the decision is about a colleague, a relative or a friend, I think twice before describing them to a tool.
+- **Moments when I am very upset.** My framing will be skewed, and the AI will follow it.
+
+## A short example, end to end
+
+To make this concrete, here is the shape of what I did for the choice I described at the start.
+
+1. I wrote the decision, the two options, the deadline and my lean, in five lines.
+2. I ran a pre-mortem on the exciting option. Three of the five causes were generic. One was not: I had not thought about what would happen to a commitment I had already made if the new thing took more time than expected.
+3. I ran the devil's advocate on both options. The case against the stable path was stronger than I had expected, and I had been underestimating it.
+4. I asked for the missing information. Two items became actual questions to two actual people, and one of the answers changed my view of the risk.
+5. I looked for the smaller first step, and found a way to test the new option for a short period before fully leaving the old one.
+
+At no point did the AI tell me what to do, and I did not ask it to. I decided two days later, with a clearer view of what I was deciding, and I could explain the reasons to someone else in a few sentences. That, more than the choice itself, is how I judge whether the process worked.
+
+## The rule I kept
+
+The one-sentence version:
+
+**Ask the AI to argue against you, then decide yourself.**
+
+And the checklist:
+
+1. Write the decision as a precise question, with options, deadline and my current lean, before opening the chat.
+2. Use roles, not opinions: a pre-mortem, a devil's advocate, a list of what I do not know.
+3. Ask for the best case for each option, including the one I am rejecting.
+4. Describe the situation neutrally, or from both sides, to catch the AI simply following me.
+5. Judge arguments by likelihood and severity, not by how well they are written.
+6. Check outside facts independently, and talk to a real person who has been there.
+7. Look for the smaller, reversible first step and the signals that would make me stop.
+8. Keep sensitive and identifying details out of the conversation, and take the final decision myself.
+
+## Next week
+
+Next week is about planning: the week ahead and the trip I have been postponing. Organizing is something AI does very well, as long as I give it my real constraints, and something it gets quietly wrong when it comes to opening hours, prices and connections. I will show how I use it to build a plan, and what I always verify before I trust it.
